@@ -1,6 +1,6 @@
 # Welcome to the Ev_Final_CalculadoraIMC_Jorge_Martinez wiki!
 
-## 1. Descripción del Proyecto
+##  Acerca de
 
 La Calculadora de IMC es una aplicación web que permite a los usuarios calcular su Índice de Masa Corporal (IMC) y hacer un seguimiento de su progreso a lo largo del tiempo. La aplicación está desarrollada en Java EE utilizando el patrón MVC e integra una base de datos MySQL.
 
