@@ -112,9 +112,9 @@ La aplicación sigue una arquitectura basada en MVC (Modelo-Vista-Controlador):
 
 -Recupera la estatura del usuario con UsuarioDAO.obtenerEstatura(nombreUsuario).
 
--Calcula el IMC con la fórmula:
+-Calcula el IMC con la fórmula;
 
-
+IMC=Peso (kg) / Estatura (m)²
 
 -Retorna el resultado en formato JSON.
 
